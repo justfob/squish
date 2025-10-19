@@ -21,7 +21,7 @@ export function CompressionOptions({
           Output Format
         </label>
         <div className="grid grid-cols-2 sm:grid-cols-5 gap-2">
-          {(['avif', 'jpeg', 'jxl', 'png', 'webp'] as const).map((format) => (
+          {(['jpeg', 'png', 'avif', 'jxl', 'webp'] as const).map((format) => (
             <button
               key={format}
               className={`px-4 py-2 rounded-md text-sm font-medium uppercase ${
